@@ -4,7 +4,7 @@ A 3D cooking game for women on (or considering) a GLP-1 and women in perimenopau
 
 **Course goal: protect your muscle on a GLP-1.** By the end, learners can explain why muscle is at risk on a GLP-1 and cook meals that protect it. The 27 screens (about 40 minutes) follow the AIDA model: a wake-up call (Attention), why muscle matters (Interest), two futures and the learner's own reason (Desire), then three cooking levels, a scenario check and a first-week plan (Action).
 
-**Play it:** open `index.html` (works offline, no server needed) or visit the GitHub Pages link for this repo.
+**Play it:** https://tolulope-pedro.github.io/Nourish-my-new-life/
 
 ## What’s inside
 - A real-time 3D kitchen in the browser (Three.js r187), built entirely in code: fridge, board, hob, oven, blender and every ingredient.
